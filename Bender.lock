@@ -85,6 +85,23 @@ packages:
     source:
       Git: https://github.com/pulp-platform/cv32e40x.git
     dependencies: []
+  fir-hwpe:
+    revision: null
+    version: null
+    source:
+      Path: working_dir/fir-hwpe
+    dependencies:
+    - hci
+    - hwpe-ctrl
+    - hwpe-stream
+    - zeroriscy
+  fir-xifu:
+    revision: null
+    version: null
+    source:
+      Path: working_dir/pulp_soc/../fir-xifu-stub
+    dependencies:
+    - cv32e40x
   fpnew:
     revision: a8e0cba6dd50f357ece73c2c955d96efc3c6c315
     version: null
@@ -118,6 +135,29 @@ packages:
     - common_verification
     - register_interface
     - tech_cells_generic
+  hci:
+    revision: d31af36ebcaf2196fb51676b40782aa8cbd9cc69
+    version: null
+    source:
+      Git: https://github.com/pulp-platform/hci.git
+    dependencies:
+    - cluster_interconnect
+    - hwpe-stream
+    - l2_tcdm_hybrid_interco
+  hwpe-ctrl:
+    revision: 877d676329785f7bba042402e0a6f329a387573d
+    version: null
+    source:
+      Git: https://github.com/pulp-platform/hwpe-ctrl.git
+    dependencies:
+    - tech_cells_generic
+  hwpe-stream:
+    revision: 817d3a2e444bbdbec8c0c0058f921ce9ebd19935
+    version: null
+    source:
+      Git: https://github.com/pulp-platform/hwpe-stream.git
+    dependencies:
+    - tech_cells_generic
   ibex:
     revision: b18f7ef178ed07f5085051f96042c670a919fd5c
     version: null
@@ -130,6 +170,12 @@ packages:
     version: 0.2.0
     source:
       Git: https://github.com/pulp-platform/jtag_pulp.git
+    dependencies: []
+  l2_tcdm_hybrid_interco:
+    revision: fa55e72859dcfb117a2788a77352193bef94ff2b
+    version: 1.0.0
+    source:
+      Git: https://github.com/pulp-platform/L2_tcdm_hybrid_interco.git
     dependencies: []
   pulp_io:
     revision: da6f8817b667f17973ecb19cb1e7aa4347108716
@@ -150,10 +196,10 @@ packages:
     - udma_sdio
     - udma_uart
   pulp_soc:
-    revision: 95550a0470c11cd5ec7b0646d1016fc408ba6a97
+    revision: null
     version: null
     source:
-      Git: https://github.com/FondazioneChipsIt/pulp_soc.git
+      Path: working_dir/pulp_soc
     dependencies:
     - adv_dbg_if
     - apb
@@ -165,6 +211,8 @@ packages:
     - common_cells
     - cv32e40p
     - cv32e40x
+    - fir-hwpe
+    - fir-xifu
     - fpnew
     - ibex
     - jtag_pulp
@@ -227,8 +275,8 @@ packages:
       Git: https://github.com/pulp-platform/tbtools.git
     dependencies: []
   tech_cells_generic:
-    revision: 7968dd6e6180df2c644636bc6d2908a49f2190cf
-    version: 0.2.13
+    revision: 3a3de73632a06826b1bd9c65a0a2e92b32016845
+    version: 0.2.14
     source:
       Git: https://github.com/pulp-platform/tech_cells_generic.git
     dependencies:
@@ -312,3 +360,9 @@ packages:
     dependencies:
     - common_cells
     - udma_core
+  zeroriscy:
+    revision: cc4068a0ccb7691cd062b809c34b2304e7fbfa36
+    version: null
+    source:
+      Git: https://github.com/yvantor/ibex.git
+    dependencies: []

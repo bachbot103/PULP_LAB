@@ -1,0 +1,11 @@
+
+# Generated files from local simulation
+.bender/
+build/
+work/
+__pycache__/
+*.pyc
+*.wlf
+*.vcd
+*.log
+*:Zone.Identifier

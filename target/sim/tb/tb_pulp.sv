@@ -494,7 +494,7 @@ module tb_pulp;
     .CORE_TYPE ( CORE_TYPE ),
     .USE_FPU   ( USE_FPU   ),
     .USE_ZFINX ( USE_ZFINX ),
-    .USE_HWPE  ( 1'b0      ), //TODO Re-expose once debugged why it is not working
+    .USE_HWPE  ( 1'b1     ), //TODO Re-expose once debugged why it is not working
     .SIM_STDOUT(SIM_STDOUT)
   ) i_dut (
     .pad_ref_clk       ( w_clk_ref           ),

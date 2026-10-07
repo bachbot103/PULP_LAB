@@ -1,0 +1,18 @@
+{
+  "README_VI.md": "1de4935d09d4428e363765f6a7502eab1ba9a195ce2cc1855b3a43a72030ec6e",
+  "VALIDATION.txt": "5c56bcb1c2f6852d402a499ce82d89a100a570f971adade7f18e64728cf476a0",
+  "constraints/kv260_pmod.xdc": "727e3d8e7daf6859bf450e58ef19ea55a78786192c7d9305fad13f78a76c5281",
+  "reference/clock_gen_fpga_original.sv": "10d829d029ae4a123bb7c8eb1301bd91e7f47608f126f8fbfb74441f3f4fd302",
+  "reference/zybo_run_original.tcl": "06eebce7be25ca3a3d2b807c0799df6cf47b7a089708093723dae4adb37abc44",
+  "reference/zyboz7_original.xdc": "df88b0bb8cc371e13a904375f6c7595f96870630f6a2868c3b6a67a593c033a3",
+  "rtl/clock_gen_kv260.sv": "c13d654b5cd9e754a5457fda0c6c03465cf8f2380a108f33d64ab1db72acb103",
+  "rtl/kv260_padframe_pads.sv": "2172de21f005c4a65ab087e0e7fac1a3473da77021c26d140dfaa4f0066cfa8b",
+  "rtl/xilinx_kv260_pulpissimo.sv": "8494506293d2fad755f2f052e45f83fc4a1bd25dc95a90639fcfaf21194cdf54",
+  "run_task37.ps1": "a7b78694e54c2668b764bd473a4a1ddca52021bc9705bc2929dfce08916b806a",
+  "tcl/bitstream_gate.tcl": "bf111a6d38045052b7da5189f69cc649fe7c741b6b2f375d9f96011ca9794d3c",
+  "tcl/build_kv260_2022_2.tcl": "226f04617d02510a5992463dbea5917553898de11fc3d8634bedd7495b41aa94",
+  "tcl/post_synth_constraints.tcl": "6848888b1f9f5be8ac4a29bce62ea82e004e15acb3196dccea633a21cbe234c4",
+  "tcl/pre_route_hold.tcl": "8b6353de1b512670ffcb70e14d84b801e6b5886606aab891fec5361ba25f619d",
+  "tcl/ps_clock.tcl": "dbfffcb570c0589945423cb30cc1cbe55f3b132a2aa0ca63364bee52f78b7b1b",
+  "validation.txt": "3c744cb9641d05c892ba073f1cd97c101776bffc0a8ccab9bf646533d516f0bb"
+}

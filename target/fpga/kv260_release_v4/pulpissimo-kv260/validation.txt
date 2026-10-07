@@ -1,0 +1,7 @@
+V3 PASS: slang semantic compilation of board wrapper/pad adapter using the actual pad packages and PULP port header; zero errors. Boundary PS/IOBUF/BUFGCE stubs used, not AMD simulation libraries.
+V3 PASS: explicit BUFGCE input=TCK, CE=1, output=buffered TCK connected to PULP pad_jtag_tck; DONT_TOUCH instance attribute.
+V3 PASS: Tcl/XDC command completeness with Tcl 9.0.4.
+V3 PASS: byte comparison with delivered v2 confirms PS clock Tcl, post-synth clock hook, pad adapter and XDC unchanged. Build Tcl only changes revision labels from 2 to 3.
+OBSERVED USER V2 LOG: PS_REF_ACTUAL_HZ=99999001, synth_1 Complete, opt_design Complete; place_design blocked by PLHDIO-3 on pulp_jtag_tck. Placement/routing did not run.
+V3 NOT RUN: real Vivado synthesis/placement/routing or hardware test. Local stubs cannot verify physical placement legality. Run v3 on the user's Windows Vivado 2022.2 and review routed reports.
+EXERCISE RTL: no modifications supplied.

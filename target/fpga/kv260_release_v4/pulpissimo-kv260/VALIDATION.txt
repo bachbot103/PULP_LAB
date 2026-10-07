@@ -1,0 +1,11 @@
+Local validation: 2026-10-06, KV260 v4
+PASS: Tcl scripts syntactically complete and executed in Tcl 9.0.4 mock.
+PASS: full project sequence synth -> route -> reports -> generation gate -> XSA -> bitstream in mock.
+PASS: no original stage files modified; board pad leaf unchanged; bootsel=00; exactly three clock mux selectors tied zero.
+PASS: SoC/peripheral clock group does not include JTAG; two JTAG datapath bounds preserved.
+PASS: slow generated clock root at divider FF Q; false path only to first synchronizer D.
+PASS: parses genuine Vivado 2022.2 report format and accounts for every clock/endpoint coverage entry.
+PASS: blocks failed setup, tiny negative path, routing errors, DRC error, TIMING-13, active coverage gap and report parser gap.
+PASS: wrong version, existing output and source/output overlap stop before bitstream generation.
+NOT RUN: actual Vivado synthesis, STA, placement, physical optimization, routing, XSA/bitstream generation, PowerShell execution or FPGA hardware.
+Scope: first lab image only; full CDC/peripheral signoff not claimed.

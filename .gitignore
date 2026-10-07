@@ -9,3 +9,33 @@ compile.tcl
 working_dir/
 /utils/bin/padrick
 /build
+
+# PULP exercise monorepo: include local IP source directories.
+!working_dir/
+!working_dir/**
+
+# Preserved Git metadata and generated outputs (kept locally).
+.git.pulp-backup
+.gitmodules.pulp-backup
+.bender*/
+build/
+work/
+__pycache__/
+.pytest_cache/
+.Xil/
+*.runs/
+*.cache/
+*.gen/
+*.sim/
+*.hw/
+*.pyc
+*.wlf
+*.vcd
+*.log
+*.jou
+*.bit
+*.dcp
+*.o
+*.elf
+*.itb
+*:Zone.Identifier
