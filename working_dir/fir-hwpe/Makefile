@@ -131,3 +131,5 @@ hw-clean:
 	rm -rf sim/modelsim.ini
 
 hw-all: hw-lib hw-compile hw-opt
+
+include verilator.mk
